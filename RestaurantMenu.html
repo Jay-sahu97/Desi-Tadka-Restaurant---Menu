@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Tadka Restaurant - Menu</title>
+    <style>
+        /* Modern Desi Restaurant CSS */
+        body {
+            font-family: 'Garamond', serif;
+            background-color: #fff9f0; /* Creamy white background */
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .menu-container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border: 8px double #800000; /* Maroon double border */
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #800000;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #800000;
+            font-size: 3em;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 1.2em;
+            color: #d4af37; /* Gold color */
+        }
+
+        h2 {
+            text-align: center;
+            color: #800000;
+            text-decoration: underline;
+            font-size: 2em;
+        }
+
+        /* Section Headings (Starter, Main Course, etc.) */
+        h3 {
+            background-color: #800000;
+            color: #d4af37;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        /* Sub-headings (Veg, Non-Veg) */
+        strong {
+            display: block;
+            font-size: 1.3em;
+            color: #2e7d32; /* Green for Veg/Non-Veg header */
+            margin-top: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Lists Styling */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ol {
+            padding-left: 20px;
+            columns: 2; /* Menu items in two columns */
+            -webkit-columns: 2;
+            -moz-columns: 2;
+        }
+
+        li {
+            padding: 5px 0;
+            font-size: 1.1em;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            border-top: 2px solid #800000;
+            padding-top: 20px;
+        }
+
+        footer h4 {
+            color: #800000;
+            font-size: 1.5em;
+        }
+
+        /* Responsive for Mobile */
+        @media (max-width: 600px) {
+            ol {
+                columns: 1;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="menu-container">
+        <header>
+            <h1>Desi Tadka Restaurant</h1>
+            <p>Taste of India</p>
+        </header>
+
+        <h2>Our Menu</h2>
+
+        <ul>
+            <li>
+                <h3>Starter</h3>
+                <ul>
+                    <li>
+                        <strong>Veg Starters</strong>
+                        <ol>
+                            <li>Paneer Tikka</li>
+                            <li>Veg Crispy</li>
+                            <li>Hara Bhara Kebab</li>
+                            <li>Gobi Manchurian (Dry)</li>
+                            <li>Aloo Tikki</li>
+                            <li>Vegetable Spring Rolls</li>
+                            <li>Dahi Ke Kabab</li>
+                        </ol>
+                    </li>
+                    <li>
+                        <strong style="color: #c62828;">Non-Veg Starters</strong>
+                        <ol>
+                            <li>Chicken Tikka</li>
+                            <li>Chicken Lollipop</li>
+                            <li>Chilli Chicken (Dry)</li>
+                            <li>Hariyali Murgh Kebab</li>
+                            <li>Honey Garlic Chicken Wings</li>
+                            <li>Chicken 65</li>
+                            <li>Mutton Galouti Kebab</li>
+                            <li>Mutton Seekh Kebab</li>
+                            <li>Amritsari Fish</li>
+                            <li>Prawn Ghee Roast</li>
+                        </ol>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <h3>Main Course</h3>
+                <ul>
+                    <li><strong>Veg Main Course</strong></li>
+                    <ol>
+                        <li>Paneer Butter Masala</li>
+                        <li>Dal Makhani</li>
+                        <li>Malai Kofta</li>
+                        <li>Palak Paneer</li>
+                        <li>Chole Masala</li>
+                        <li>Aloo Gobi</li>
+                    </ol>
+                    <li><strong style="color: #c62828;">Non-Veg Main Course</strong></li>
+                    <ol>
+                        <li>Butter Chicken</li>
+                        <li>Chicken Tikka Masala</li>
+                        <li>Chicken Karahi</li>
+                        <li>Tandoori Chicken</li>
+                        <li>Chicken Chettinad</li>
+                        <li>Rogan Josh</li>
+                        <li>Mutton Korma</li>
+                        <li>Laal Maas</li>
+                        <li>Egg Curry/Bhurji</li>
+                        <li>Malabar Prawn Curry</li>
+                    </ol>
+                </ul>
+            </li>
+
+            <li>
+                <h3>Rice & Biryani</h3>
+                <ul>
+                    <li><strong>Biryani Specialties</strong></li>
+                    <ol>
+                        <li>Hyderabadi Veg Biryani</li>
+                        <li>Paneer Biryani</li>
+                        <li>Ambur Style Veg Biryani</li>
+                        <li>Kofta Biryani</li>
+                        <li>Chicken/Mutton Biryani</li>
+                        <li>Lucknowi Biryani</li>
+                        <li>Kolkata Biryani</li>
+                        <li>Thalassery Biryani</li>
+                    </ol>
+                    <li><strong>Choice of Rice</strong></li>
+                    <ol>
+                        <li>Plain Rice</li>
+                        <li>Jeera Rice</li>
+                        <li>Pulao</li>
+                        <li>Khichdi</li>
+                        <li>Lemon Rice</li>
+                        <li>Curd Rice</li>
+                        <li>Fried Rice</li>
+                    </ol>
+                </ul>
+            </li>
+
+            <li>
+                <h3>Indian Breads</h3>
+                <ol>
+                    <li>Plain Roti</li>
+                    <li>Tandoori Roti</li>
+                    <li>Butter Tandoori Roti</li>
+                    <li>Naan</li>
+                    <li>Butter Naan</li>
+                    <li>Garlic Butter Naan</li>
+                    <li>Kulcha</li>
+                    <li>Paratha</li>
+                    <li>Bhakri</li>
+                </ol>
+            </li>
+
+            <li>
+                <h3>Refreshing Drinks</h3>
+                <ol>
+                    <li>Sweet Lassi</li>
+                    <li>Masala Chaas</li>
+                </ol>
+            </li>
+        </ul>
+
+        <footer>
+            <h4>Thank You For Visiting!</h4>
+        </footer>
+    </div>
+</body>
+
+</html>
